@@ -45,12 +45,12 @@ a otevřít http://localhost:8000
 
 ## Práce na dvou počítačích (Mac mini ⇄ MacBook)
 
-Repo je na GitHubu: `romantycka/wallner`. Postup vždy:
+Repo je na GitHubu: `MakeWorks-Urbio/wallner`. Postup vždy:
 
 1. Před začátkem práce: `git pull`
 2. Po práci: `git add -A && git commit -m "popis" && git push`
 
-Na MacBooku poprvé: `git clone https://github.com/romantycka/wallner.git`
+Na MacBooku poprvé: `git clone https://github.com/MakeWorks-Urbio/wallner.git`
 
 Náhled běží na GitHub Pages (větev `main`, kořen).
 Za ~4 měsíce převod na vlastní doménu přes Cloudflare (stejně jako ostatní weby).
