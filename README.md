@@ -23,15 +23,28 @@ assets/fonts/         self-hostované fonty (Fraunces, Jost, Great Vibes) – kv
 
 ## Jak to funguje
 
-- **Texty** jsou 1:1 převzaté z původního webu (CS i DE verze). Neměnit bez podkladů od Petry.
+- **Texty** jsou převzaté z původního webu. Neměnit bez podkladů od Petry. Oproti originálu
+  jsou opravené jen chyby v němčině a nově napsaný Datenschutz.
+- **Datenschutz** popisuje současný stav (GitHub Pages, bez cookies a analytiky).
+  Při změně hostingu, např. při zapojení Cloudflare, ho upravit v obou verzích.
 - **Spotify / YouTube přehrávače** se načítají až po kliknutí na obálku
   (žádné cookies třetích stran při načtení stránky → není potřeba cookie lišta).
   YouTube běží přes youtube-nocookie.com.
 - **Formuláře** (kontakt, objednávka CD, objednávka triček) otevřou e-mailového
   klienta s předvyplněnou zprávou na petra.w.musik@gmail.com (mailto).
   Až bude potřeba „opravdové“ odesílání, dá se zapojit např. Formspree.
-- **Audio ukázka** „Věř srdci svému (Album mix)“ z původního webu je nahrazena
-  Spotify přehrávačem alba. Pokud Petra dodá mp3, dá se vrátit vlastní přehrávač.
+- **Audio** „Věř srdci svému (Album mix)“ (`assets/audio/`) a video v pozadí
+  Diskografie (`assets/video/`) pocházejí z původního webu.
+
+## Druhá verze designu (`v2/`)
+
+Stejný obsah i názvy souborů (CS ve `v2/`, DE ve `v2/de/`), jiný design.
+Má vlastní `v2/assets/` (styl, skript, logo, hedvábné pozadí, fonty Parisienne a Alegreya Sans);
+obrázky, audio a video sdílí s první verzí z `assets/`.
+
+## Kontrola
+
+`python3 tests/check.py` ověří obsah a místní odkazy na všech 32 stránkách.
 
 ## Lokální náhled
 
